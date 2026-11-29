@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-11-29T18:34:54.306254+00:00",
+  "updated_at": "2026-11-29T19:42:57.426388+00:00",
   "jobs": [
+    {
+      "id": "Arbeitnow:remote-enterprise-account-executive-iii-uae-403434",
+      "title": "Enterprise Account Executive III - UAE",
+      "company": "Camunda",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-enterprise-account-executive-iii-uae-403434",
+      "date": "2026-11-29",
+      "source": "Arbeitnow",
+      "score": 6.0,
+      "summary": "Camunda is the enterprise platform for agentic orchestration , enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end business processes. With built-in governance, auditability, and human oversight, Camunda…"
+    },
     {
       "id": "Arbeitnow:remote-enterprise-account-executive-fr-bnl-se-berlin-381716",
       "title": "Enterprise Account Executive - FR/BNL/SE (m/f/x)",
