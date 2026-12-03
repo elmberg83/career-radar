@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T13:10:05.292771+00:00",
+  "updated_at": "2026-12-03T16:18:50.605643+00:00",
   "jobs": [
     {
       "id": "Arbeitnow:remote-senior-customer-success-manager-292606",
@@ -24,6 +24,17 @@
       "summary": "We’re looking for a results-driven Sales Director to build and scale Cenosco’s commercial presence across Europe with a strong focus on the Oil & Gas, Chemical, Mining and Petrochemical industries. This is a high-impact opportunity for an…"
     },
     {
+      "id": "Arbeitnow:remote-head-of-customer-success-204320",
+      "title": "Head of Customer Success",
+      "company": "Haut Ai",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/haut-ai/remote-head-of-customer-success-204320",
+      "date": "2026-12-03",
+      "source": "Arbeitnow",
+      "score": 7.1,
+      "summary": "Haut.AI is a pioneering BeautyTech startup at the forefront of personalized skincare solutions. We combine scientific research with artificial intelligence to deliver innovative solutions that actually work. Backed by leading European VCs and…"
+    },
+    {
       "id": "Arbeitnow:remote-sales-director-cemea-322999",
       "title": "Sales Director, CEMEA",
       "company": "Temporal Technologies",
@@ -44,6 +55,17 @@
       "source": "Arbeitnow",
       "score": 6.7,
       "summary": "<div class=\"content-intro\"><p><strong>Welcome to Planet. We believe in using space to help life on Earth.</strong></p> <p>Planet designs, builds, and operates the largest constellation of imaging satellites in history. This constellation delivers…"
+    },
+    {
+      "id": "Arbeitnow:remote-account-manager-445657",
+      "title": "Account Manager",
+      "company": "Haut Ai",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/haut-ai/remote-account-manager-445657",
+      "date": "2026-12-03",
+      "source": "Arbeitnow",
+      "score": 6.0,
+      "summary": "Haut.AI is a pioneering BeautyTech startup at the forefront of personalized skincare solutions. We combine cutting-edge scientific research with artificial intelligence to deliver solutions that drive measurable impact. Backed by leading European…"
     },
     {
       "id": "Arbeitnow:remote-senior-sales-manager-cloud-solutions-uki-148025",
@@ -883,11 +905,10 @@
     }
   ],
   "sources": [
+    "Arbeitnow",
     "Remotive",
     "Greenhouse · Trustpilot"
   ],
-  "errors": [
-    "Arbeitnow: <urlopen error _ssl.c:994: The handshake operation timed out>"
-  ],
+  "errors": [],
   "note": "Betyg är regelbaserade uppskattningar. Äldre träffar kan vara stängda; kontrollera hos arbetsgivaren."
 }
