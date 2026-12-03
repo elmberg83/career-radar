@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-03T10:31:37.905124+00:00",
+  "updated_at": "2026-12-03T13:10:05.292771+00:00",
   "jobs": [
+    {
+      "id": "Arbeitnow:remote-senior-customer-success-manager-292606",
+      "title": "(Senior) Customer Success Manager (f/m/d)",
+      "company": "plancraft",
+      "location": "Remote (within Germany)",
+      "url": "https://www.arbeitnow.com/jobs/companies/plancraft/remote-senior-customer-success-manager-292606",
+      "date": "2026-12-03",
+      "source": "Arbeitnow",
+      "score": 7.9,
+      "summary": "UNSER PURPOSE BEI PLANCRAFT Gemeinsam das Rückgrat des europäischen Handwerks aufbauen – mit moderner Software und smarten AI-Lösungen. Wir entwickeln nicht einfach nur Software – wir haben die Mission, Handwerkerinnen und Handwerksbetrieben mehr…"
+    },
     {
       "id": "Arbeitnow:regional-sales-director-europe-334427",
       "title": "Regional Sales Director Europe",
@@ -872,10 +883,11 @@
     }
   ],
   "sources": [
-    "Arbeitnow",
     "Remotive",
     "Greenhouse · Trustpilot"
   ],
-  "errors": [],
+  "errors": [
+    "Arbeitnow: <urlopen error _ssl.c:994: The handshake operation timed out>"
+  ],
   "note": "Betyg är regelbaserade uppskattningar. Äldre träffar kan vara stängda; kontrollera hos arbetsgivaren."
 }
