@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-05T01:28:12.123921+00:00",
+  "updated_at": "2026-12-05T09:59:24.519328+00:00",
   "jobs": [
+    {
+      "id": "Arbeitnow:account-director-dach-berlin-446377",
+      "title": "Account Director (DACH)",
+      "company": "Snyk",
+      "location": "Germany - Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/snyk/account-director-dach-berlin-446377",
+      "date": "2026-12-05",
+      "source": "Arbeitnow",
+      "score": 7.1,
+      "summary": "Unleash AI Innovators, Securely Software is being rewritten in real time. AI agents are starting to write more code than humans do, at a speed no security team has ever had to match, and that single shift is opening up the biggest opportunity our…"
+    },
+    {
+      "id": "Arbeitnow:remote-enterprise-account-executive-iii-na-97645",
+      "title": "Enterprise Account Executive III - NA",
+      "company": "Camunda",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-enterprise-account-executive-iii-na-97645",
+      "date": "2026-12-05",
+      "source": "Arbeitnow",
+      "score": 6.0,
+      "summary": "Camunda is the enterprise platform for agentic orchestration , enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end business processes. With built-in governance, auditability, and human oversight, Camunda…"
+    },
     {
       "id": "Arbeitnow:remote-senior-technical-account-manager-travel-supply-252291",
       "title": "Senior Technical Account Manager - Travel Supply",
