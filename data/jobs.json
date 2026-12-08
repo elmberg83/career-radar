@@ -1,6 +1,50 @@
 {
-  "updated_at": "2026-12-08T06:01:27.402942+00:00",
+  "updated_at": "2026-12-08T19:13:57.190638+00:00",
   "jobs": [
+    {
+      "id": "Arbeitnow:remote-vp-federal-strategy-partnership-183124",
+      "title": "VP Federal Strategy & Partnership",
+      "company": "Replit",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/replit/remote-vp-federal-strategy-partnership-183124",
+      "date": "2026-12-08",
+      "source": "Arbeitnow",
+      "score": 7.9,
+      "summary": "Replit is the agentic software creation platform that enables anyone to build applications using natural language. With millions of users worldwide, Replit is democratizing software development by removing traditional barriers to application…"
+    },
+    {
+      "id": "Arbeitnow:remote-strategic-partnerships-lead-280261",
+      "title": "Strategic Partnerships Lead",
+      "company": "Mymoneymatters",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/mymoneymatters/remote-strategic-partnerships-lead-280261",
+      "date": "2026-12-08",
+      "source": "Arbeitnow",
+      "score": 7.1,
+      "summary": "Money stress is the biggest productivity killer in the workplace - My Money Matters exists to change that. We're building an app that improves employees' finances automatically every pay day - giving them financial tools that directly improve…"
+    },
+    {
+      "id": "Arbeitnow:customer-success-manager-uk-london-285815",
+      "title": "Customer Success Manager (UK)",
+      "company": "Onestock",
+      "location": "Remote - UKI",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/onestock/customer-success-manager-uk-london-285815",
+      "date": "2026-12-08",
+      "source": "Arbeitnow",
+      "score": 7.1,
+      "summary": "Join OneStock: Let’s shape the future of retail together! 🚀 The Context A French software vendor and European leader, OneStock develops a business-critical Order Management System (OMS) for the retail industry. Our mission: unify physical and…"
+    },
+    {
+      "id": "Arbeitnow:remote-account-manager-germany-106106",
+      "title": "Account Manager, Germany (m/w/d)",
+      "company": "Pallon.com",
+      "location": "Germany / Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/palloncom/remote-account-manager-germany-106106",
+      "date": "2026-12-08",
+      "source": "Arbeitnow",
+      "score": 6.8,
+      "summary": "💧 About Pallon At Pallon, a spin-off from ETH Zurich, we build AI that automatically codes defects in sewer and manhole inspection videos and helps cities decide when and how to rehabilitate their pipes. By providing more precise, objective data,…"
+    },
     {
       "id": "Arbeitnow:remote-enterprise-account-executive-fr-bnl-se-berlin-99842",
       "title": "Enterprise Account Executive - FR/BNL/SE (m/f/x)",
