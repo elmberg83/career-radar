@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T19:13:57.190638+00:00",
+  "updated_at": "2026-12-09T04:29:00.293470+00:00",
   "jobs": [
     {
       "id": "Arbeitnow:remote-vp-federal-strategy-partnership-183124",
@@ -24,6 +24,17 @@
       "summary": "Money stress is the biggest productivity killer in the workplace - My Money Matters exists to change that. We're building an app that improves employees' finances automatically every pay day - giving them financial tools that directly improve…"
     },
     {
+      "id": "Arbeitnow:remote-national-key-account-manager-486270",
+      "title": "National Key Account Manager",
+      "company": "Veezu",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/veezu/remote-national-key-account-manager-486270",
+      "date": "2026-12-08",
+      "source": "Arbeitnow",
+      "score": 7.1,
+      "summary": "Your role at Veezu: As a National Key Account Manager , you will be responsible for managing a portfolio of key account customers across the UK. This is a highly proactive role focused on building strong, visible relationships within customer…"
+    },
+    {
       "id": "Arbeitnow:customer-success-manager-uk-london-285815",
       "title": "Customer Success Manager (UK)",
       "company": "Onestock",
@@ -44,6 +55,17 @@
       "source": "Arbeitnow",
       "score": 6.8,
       "summary": "💧 About Pallon At Pallon, a spin-off from ETH Zurich, we build AI that automatically codes defects in sewer and manhole inspection videos and helps cities decide when and how to rehabilitate their pipes. By providing more precise, objective data,…"
+    },
+    {
+      "id": "Arbeitnow:remote-manager-enterprise-account-management-80715",
+      "title": "Manager, Enterprise Account Management",
+      "company": "UiPath",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/uipath/remote-manager-enterprise-account-management-80715",
+      "date": "2026-12-08",
+      "source": "Arbeitnow",
+      "score": 6.0,
+      "summary": "Life at UiPath The people at UiPath believe in the transformative power of automation to change how the world works. We’re committed to creating category-leading enterprise software that unleashes that power. To make that happen, we need people…"
     },
     {
       "id": "Arbeitnow:remote-enterprise-account-executive-fr-bnl-se-berlin-99842",
@@ -869,72 +891,6 @@
       "source": "Arbeitnow",
       "score": 6.0,
       "summary": "<p><strong>Description</strong></p> <p>Keeper is hiring a driven, German speaking Senior Channel Account Manager to join the Keeper EMEA Channel Sales team. Qualified candidates must permanently reside in the UK (London). This is a fully remote…"
-    },
-    {
-      "id": "Arbeitnow:remote-strategic-account-executive-manufacturing-206696",
-      "title": "Strategic Account Executive - Manufacturing",
-      "company": "celonis",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.ch/jobs/companies/celonis/remote-strategic-account-executive-manufacturing-206696",
-      "date": "2026-11-17",
-      "source": "Arbeitnow",
-      "score": 7.9,
-      "summary": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the…"
-    },
-    {
-      "id": "Arbeitnow:remote-customer-success-manager-bretagne-146851",
-      "title": "Customer Success Manager",
-      "company": "Instagrid",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.fr/jobs/companies/instagrid/remote-customer-success-manager-bretagne-146851",
-      "date": "2026-11-17",
-      "source": "Arbeitnow",
-      "score": 7.9,
-      "summary": "Pure instant power. Anywhere. We have created the world’s most advanced portable power supplies, bringing freedom to the way our customers work. With you we want to shape a world where advanced technology meets environmental responsibility and…"
-    },
-    {
-      "id": "Arbeitnow:remote-customer-success-manager-key-440393",
-      "title": "Customer Success Manager - Key",
-      "company": "Sugarai",
-      "location": "Germany - Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/sugarai/remote-customer-success-manager-key-440393",
-      "date": "2026-11-17",
-      "source": "Arbeitnow",
-      "score": 7.9,
-      "summary": "About SugarAI SugarAI is redefining CRM for the age of AI. We’re delivering on the original promise of CRM—turning fragmented customer and revenue signals into clear, prioritized action. Instead of more dashboards or surface-level insights, we…"
-    },
-    {
-      "id": "Arbeitnow:remote-director-customer-success-strategy-operations-390998",
-      "title": "Director, Customer Success Strategy & Operations",
-      "company": "Spring Health",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/spring-health/remote-director-customer-success-strategy-operations-390998",
-      "date": "2026-11-17",
-      "source": "Arbeitnow",
-      "score": 7.9,
-      "summary": "Our mission: eliminating every barrier to mental health. Spring Health is a global mental health company on a mission to eliminate every barrier to mental health. We're building a world where getting support is simple, personal, and built around…"
-    },
-    {
-      "id": "Arbeitnow:regional-partnerships-manager-dach-munich-355118",
-      "title": "Regional Partnerships Manager - DACH",
-      "company": "Constructor",
-      "location": "Remote - Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/constructor/regional-partnerships-manager-dach-munich-355118",
-      "date": "2026-11-17",
-      "source": "Arbeitnow",
-      "score": 7.1,
-      "summary": "About You The DACH Partnerships Manager is a strategic leader responsible for establishing and growing Constructor's partner ecosystem in the DACH region. This role involves identifying, developing, and managing key relationships with SIs,…"
-    },
-    {
-      "id": "Arbeitnow:remote-talent-pool-sales-manager-113505",
-      "title": "Talent Pool: Sales Manager (m/f/d)",
-      "company": "Roompricegenie",
-      "location": "Remote Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/roompricegenie/remote-talent-pool-sales-manager-113505",
-      "date": "2026-11-17",
-      "source": "Arbeitnow",
-      "score": 6.0,
-      "summary": "About RoomPriceGenie ✨🧞‍♂️ Founded in 2017, RoomPriceGenie is dedicated to helping hoteliers around the globe achieve optimal pricing. 🌍 We understand that many small hotels face challenges with digitalization, making their operations…"
     },
     {
       "id": "Greenhouse · Trustpilot:8272986",
