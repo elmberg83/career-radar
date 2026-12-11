@@ -1,6 +1,39 @@
 {
-  "updated_at": "2026-12-10T07:59:13.424506+00:00",
+  "updated_at": "2026-12-11T01:16:29.925843+00:00",
   "jobs": [
+    {
+      "id": "Arbeitnow:remote-director-of-strategic-accounts-emerging-enterprise-20500",
+      "title": "Director of Strategic Accounts - Emerging Enterprise",
+      "company": "tanium",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/tanium/remote-director-of-strategic-accounts-emerging-enterprise-20500",
+      "date": "2026-12-10",
+      "source": "Arbeitnow",
+      "score": 7.9,
+      "summary": "<p><strong><span class=\"TextRun SCXW18716329 BCX0\" lang=\"EN-US\" data-contrast=\"auto\"><span class=\"NormalTextRun SCXW18716329 BCX0\" data-ccp-parastyle=\"heading 1\">D</span><span class=\"NormalTextRun SCXW18716329 BCX0\" data-ccp-parastyle=\"heading…"
+    },
+    {
+      "id": "Arbeitnow:remote-senior-customer-success-manager-uk-270641",
+      "title": "Senior Customer Success Manager - UK",
+      "company": "Apollo Graphql",
+      "location": "United Kingdom (Remote)",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/apollo-graphql/remote-senior-customer-success-manager-uk-270641",
+      "date": "2026-12-10",
+      "source": "Arbeitnow",
+      "score": 7.9,
+      "summary": "About the role and team Apollo's Customer Success team drives adoption across our enterprise customers and helps them get the most out of GraphOS. In EMEA, those customers run GraphOS at scale, often across hundreds of services and dozens of…"
+    },
+    {
+      "id": "Arbeitnow:remote-team-lead-customer-success-southern-europe-336211",
+      "title": "Team Lead Customer Success - Southern Europe",
+      "company": "Constructor",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/constructor/remote-team-lead-customer-success-southern-europe-336211",
+      "date": "2026-12-10",
+      "source": "Arbeitnow",
+      "score": 7.9,
+      "summary": "About You You're a jack-of-all-trades with a passion for cool technology and interacting with people and making them happy. You're a self-starter who's good at triaging problems and working on the most important one. You've worked directly with…"
+    },
     {
       "id": "Arbeitnow:remote-senior-commercial-customer-success-manager-dutch-speaking-283046",
       "title": "(Senior) Commercial Customer Success Manager (d/f/m) - Dutch Speaking",
@@ -22,6 +55,17 @@
       "source": "Arbeitnow",
       "score": 6.8,
       "summary": "NetBox Labs is seeking a Channel Account Manager (CAM) to play a key role in the growth and expansion of our partner business. You will report to the VP of Partnerships. Your mandate is simple to state and demanding to execute: drive NetBox Labs…"
+    },
+    {
+      "id": "Arbeitnow:remote-enterprise-account-executive-uk-london-49552",
+      "title": "Enterprise Account Executive, UK",
+      "company": "Chaos",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/chaos/remote-enterprise-account-executive-uk-london-49552",
+      "date": "2026-12-10",
+      "source": "Arbeitnow",
+      "score": 6.0,
+      "summary": "**This position is based in the UK with remote working options. Applicants must hold a valid work/residence permit for the respective location.** Chaos is a leading global software company that provides world-class visualization and design…"
     },
     {
       "id": "Arbeitnow:remote-enterprise-account-executive-iii-oil-and-gas-na-346018",
@@ -825,28 +869,6 @@
       "source": "Arbeitnow",
       "score": 6.0,
       "summary": "At Sanity.io , we’re building the future of AI-powered Content Operations. Our AI Content Operating System gives teams the freedom to model, create, and automate content the way their business works, accelerating digital development and…"
-    },
-    {
-      "id": "Arbeitnow:remote-strategic-account-executive-france-309663",
-      "title": "Strategic Account Executive, France",
-      "company": "gitlab",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.fr/jobs/companies/gitlab/remote-strategic-account-executive-france-309663",
-      "date": "2026-11-19",
-      "source": "Arbeitnow",
-      "score": 7.9,
-      "summary": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate…"
-    },
-    {
-      "id": "Arbeitnow:remote-customer-success-manager-h-f-bretagne-23143",
-      "title": "Customer Success Manager (H/F)",
-      "company": "Instagrid",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.fr/jobs/companies/instagrid/remote-customer-success-manager-h-f-bretagne-23143",
-      "date": "2026-11-19",
-      "source": "Arbeitnow",
-      "score": 7.9,
-      "summary": "Pure instant power. Anywhere. We have created the world’s most advanced portable power supplies, bringing freedom to the way our customers work. With you we want to shape a world where advanced technology meets environmental responsibility and…"
     },
     {
       "id": "Greenhouse · Trustpilot:8272986",
