@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T09:00:21.284176+00:00",
+  "updated_at": "2026-12-13T01:42:25.362121+00:00",
   "jobs": [
     {
       "id": "Arbeitnow:remote-enterprise-account-executive-fr-bnl-se-berlin-43943",
@@ -22,6 +22,17 @@
       "source": "Arbeitnow",
       "score": 6.8,
       "summary": "Account Executive (m/f/x) (English Speaking) Location: EU (Remote) Comp: 120k EUR base Territories: UKI/Nordics Who You’ll Work For : At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a…"
+    },
+    {
+      "id": "Arbeitnow:remote-enterprise-account-executive-retail-travel-logistics-ttl-470497",
+      "title": "Enterprise Account Executive – Retail, Travel & Logistics (TTL)",
+      "company": "UiPath",
+      "location": "Remote-Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/uipath/remote-enterprise-account-executive-retail-travel-logistics-ttl-470497",
+      "date": "2026-12-12",
+      "source": "Arbeitnow",
+      "score": 5.8,
+      "summary": "Life at UiPath The people at UiPath believe in the transformative power of automation to change how the world works. We’re committed to creating category-leading enterprise software that unleashes that power. To make that happen, we need people…"
     },
     {
       "id": "Arbeitnow:remote-strategic-account-executive-125350",
@@ -748,28 +759,6 @@
       "source": "Arbeitnow",
       "score": 6.0,
       "summary": "As the first Enterprise Account Executive for DACH, you will lead 360Learning’s expansion into one of Europe’s most strategic markets. Joining a team of 9 Enterprise AEs across France and the UK, you will bring our proven enterprise sales motion…"
-    },
-    {
-      "id": "Arbeitnow:remote-strategic-account-executive-494000",
-      "title": "Strategic Account Executive",
-      "company": "gitlab",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/gitlab/remote-strategic-account-executive-494000",
-      "date": "2026-11-21",
-      "source": "Arbeitnow",
-      "score": 7.9,
-      "summary": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate…"
-    },
-    {
-      "id": "Arbeitnow:regional-partnerships-manager-uk-london-446988",
-      "title": "Regional Partnerships Manager - UK",
-      "company": "Constructor",
-      "location": "Remote - UK",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/constructor/regional-partnerships-manager-uk-london-446988",
-      "date": "2026-11-21",
-      "source": "Arbeitnow",
-      "score": 7.1,
-      "summary": "About You The Partnerships Manager is a strategic leader responsible for establishing and growing Constructor's partner ecosystem in the UK. This role involves identifying, developing, and managing key relationships with SIs, agencies and ISVs/…"
     },
     {
       "id": "Greenhouse · Trustpilot:8401946",
