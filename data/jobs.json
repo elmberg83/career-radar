@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T19:44:22.052118+00:00",
+  "updated_at": "2026-12-17T01:13:59.649595+00:00",
   "jobs": [
     {
       "id": "Arbeitnow:remote-strategic-account-executive-spain-428522",
@@ -44,6 +44,17 @@
       "source": "Arbeitnow",
       "score": 6.8,
       "summary": "Account Executive (m/f/x) (English Speaking) Location: EU (Remote) Comp: 120k EUR base Territories: UKI/Nordics Who You’ll Work For : At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a…"
+    },
+    {
+      "id": "Arbeitnow:remote-enterprise-account-executive-367718",
+      "title": "Enterprise Account Executive",
+      "company": "Oscilar",
+      "location": "Remote - UK",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/oscilar/remote-enterprise-account-executive-367718",
+      "date": "2026-12-16",
+      "source": "Arbeitnow",
+      "score": 6.0,
+      "summary": "At Oscilar, we're building the most advanced AI Risk Decisioning™ Platform. Banks, fintechs, and digitally native organizations rely on us to manage their fraud, credit, and compliance risk with the power of AI. If you're passionate about solving…"
     },
     {
       "id": "Arbeitnow:remote-sr-sales-manager-germany-379936",
@@ -778,50 +789,6 @@
       "location": "Remote job",
       "url": "https://www.arbeitnow.fr/jobs/companies/signode/remote-business-development-manager-new-customer-acquisition-creteil-381862",
       "date": "2026-11-26",
-      "source": "Arbeitnow",
-      "score": 6.7,
-      "summary": "Build new relationships. Win new business. Drive growth. We are looking for an experienced Business Development Manager – New Customer Acquisition to identify and win new customers across Europe. This is a hands-on commercial role for someone who…"
-    },
-    {
-      "id": "Arbeitnow:remote-customer-success-manager-italy-full-cycle-56940",
-      "title": "Customer Success Manager – Italy (full-cycle)",
-      "company": "Luminovo GmbH",
-      "location": "🇪🇺 Europe (remote)",
-      "url": "https://www.arbeitnow.com/jobs/companies/luminovo-gmbh/remote-customer-success-manager-italy-full-cycle-56940",
-      "date": "2026-11-25",
-      "source": "Arbeitnow",
-      "score": 7.9,
-      "summary": "From autonomous vehicles to medical devices, we believe the electronics industry is at the heart of global innovation - and we’re here to remove the bottlenecks that slow it down. Luminovo helps innovators to bring new electronic products to…"
-    },
-    {
-      "id": "Arbeitnow:remote-customer-success-manager-emea-154272",
-      "title": "Customer Success Manager - EMEA",
-      "company": "Tenex",
-      "location": "Remote-United Kingdom",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/tenex/remote-customer-success-manager-emea-154272",
-      "date": "2026-11-25",
-      "source": "Arbeitnow",
-      "score": 7.1,
-      "summary": "Company Overview: TENEX is an AI-native, automation-first, built-for-scale Managed Detection and Response (MDR) provider. We are a force multiplier for defenders, helping organizations enhance their cybersecurity posture through advanced threat…"
-    },
-    {
-      "id": "Arbeitnow:strategic-account-executive-uk-ireland-video-production-media-and-games-london-358403",
-      "title": "Strategic Account Executive, UK & Ireland — Video Production, Media and Games",
-      "company": "Higgsfield",
-      "location": "Remote, United Kingdom",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/higgsfield/strategic-account-executive-uk-ireland-video-production-media-and-games-london-358403",
-      "date": "2026-11-25",
-      "source": "Arbeitnow",
-      "score": 7.1,
-      "summary": "Why work at Higgsfield AI? We're the fastest-scaling generative AI company in history, hitting $1B in annual revenue run rate, 30M+ users worldwide, and powering 390 of Fortune 500 brands. We're building at the absolute frontier of AI-powered…"
-    },
-    {
-      "id": "Arbeitnow:remote-business-development-manager-new-customer-acquisition-creteil-337682",
-      "title": "Business Development Manager - New Customer Acquisition",
-      "company": "Signode",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.fr/jobs/companies/signode/remote-business-development-manager-new-customer-acquisition-creteil-337682",
-      "date": "2026-11-25",
       "source": "Arbeitnow",
       "score": 6.7,
       "summary": "Build new relationships. Win new business. Drive growth. We are looking for an experienced Business Development Manager – New Customer Acquisition to identify and win new customers across Europe. This is a hands-on commercial role for someone who…"
