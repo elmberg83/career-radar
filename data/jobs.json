@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-17T23:16:40.428938+00:00",
+  "updated_at": "2026-12-18T03:25:08.547394+00:00",
   "jobs": [
+    {
+      "id": "Arbeitnow:head-of-sales-london-298882",
+      "title": "Head of Sales",
+      "company": "Jua",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/jua/head-of-sales-london-298882",
+      "date": "2026-12-17",
+      "source": "Arbeitnow",
+      "score": 7.5,
+      "summary": "Overview Physical AI, a real model of the world, is the next trillion dollar opportunity and a foundational pillar for energy, robotics and superintelligence. At Jua we are building it now. Our models already run on four continents and help power…"
+    },
     {
       "id": "Arbeitnow:werkstudent-customer-success-ops-remote-252104",
       "title": "Werkstudent (m/w/d) Customer Success Ops - Remote",
@@ -783,39 +794,6 @@
       "summary": "Du fühlst dich in der Energiewirtschaft (Utilities) zu Hause und willst die Digitalisierung der Branche nicht nur auf dem Papier konzipieren, sondern direkt im System bauen? Du bringst tiefe Erfahrung in der SAP-Entwicklung mit und hast Lust,…"
     },
     {
-      "id": "Arbeitnow:remote-sr-customer-success-manager-french-speaking-422782",
-      "title": "Sr. Customer Success Manager (French Speaking)",
-      "company": "Constructor",
-      "location": "Remote - France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/constructor/remote-sr-customer-success-manager-french-speaking-422782",
-      "date": "2026-11-26",
-      "source": "Arbeitnow",
-      "score": 7.9,
-      "summary": "About You You're a jack-of-all-trades with a passion for cool technology and interacting with people and making them happy. You're a self-starter who's good at triaging problems and working on the most important one. You've worked directly with…"
-    },
-    {
-      "id": "Arbeitnow:business-development-manager-integrator-partners-benelux-anywhere-in-the-netherlands-463097",
-      "title": "Business Development Manager, Integrator Partners - BENELUX",
-      "company": "Dtact",
-      "location": "Anywhere in the Netherlands",
-      "url": "https://www.arbeitnow.nl/jobs/companies/dtact/business-development-manager-integrator-partners-benelux-anywhere-in-the-netherlands-463097",
-      "date": "2026-11-26",
-      "source": "Arbeitnow",
-      "score": 7.5,
-      "summary": "Business Development Manager, Integrator Partners - BENELUX Location: Netherlands – regular travel within BENELUX Start date: Q1 2027 Compensation: €65K - €85K base annually (depending on experience and location) +OTE Employment type: Full-time…"
-    },
-    {
-      "id": "Arbeitnow:remote-business-development-manager-new-customer-acquisition-creteil-381862",
-      "title": "Business Development Manager - New Customer Acquisition",
-      "company": "Signode",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.fr/jobs/companies/signode/remote-business-development-manager-new-customer-acquisition-creteil-381862",
-      "date": "2026-11-26",
-      "source": "Arbeitnow",
-      "score": 6.7,
-      "summary": "Build new relationships. Win new business. Drive growth. We are looking for an experienced Business Development Manager – New Customer Acquisition to identify and win new customers across Europe. This is a hands-on commercial role for someone who…"
-    },
-    {
       "id": "Greenhouse · Trustpilot:8401950",
       "title": "Business Development Representative, Mid-Market (German speaking)",
       "company": "Trustpilot",
@@ -861,11 +839,10 @@
     }
   ],
   "sources": [
+    "Arbeitnow",
     "Remotive",
     "Greenhouse · Trustpilot"
   ],
-  "errors": [
-    "Arbeitnow: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
-  ],
+  "errors": [],
   "note": "Betyg är regelbaserade uppskattningar. Äldre träffar kan vara stängda; kontrollera hos arbetsgivaren."
 }
