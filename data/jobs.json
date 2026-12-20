@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-20T07:26:06.763802+00:00",
+  "updated_at": "2026-12-20T13:57:53.271128+00:00",
   "jobs": [
+    {
+      "id": "Arbeitnow:remote-regional-sales-director-39999",
+      "title": "Regional Sales Director",
+      "company": "gitlab",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/gitlab/remote-regional-sales-director-39999",
+      "date": "2026-12-20",
+      "source": "Arbeitnow",
+      "score": 7.5,
+      "summary": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate…"
+    },
     {
       "id": "Arbeitnow:remote-senior-customer-success-manager-dach-401891",
       "title": "Senior Customer Success Manager - DACH",
@@ -22,6 +33,17 @@
       "source": "Arbeitnow",
       "score": 6.8,
       "summary": "At ClickUp, we're building the future of work: the first truly converged AI workspace unifying tasks, docs, chat, calendar, and enterprise search, all supercharged by context-driven AI. We are an AI-native company. Every team member is expected…"
+    },
+    {
+      "id": "Arbeitnow:remote-regional-director-public-sector-uk-i-187491",
+      "title": "Regional Director - Public Sector, UK/I",
+      "company": "gitlab",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-regional-director-public-sector-uk-i-187491",
+      "date": "2026-12-20",
+      "source": "Arbeitnow",
+      "score": 6.8,
+      "summary": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate…"
     },
     {
       "id": "Arbeitnow:director-business-development-genomics-united-states-or-the-european-union-234779",
