@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-20T01:34:53.159404+00:00",
+  "updated_at": "2026-12-20T07:26:06.763802+00:00",
   "jobs": [
+    {
+      "id": "Arbeitnow:remote-senior-customer-success-manager-dach-401891",
+      "title": "Senior Customer Success Manager - DACH",
+      "company": "Saviynt",
+      "location": "Remote Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/saviynt/remote-senior-customer-success-manager-dach-401891",
+      "date": "2026-12-20",
+      "source": "Arbeitnow",
+      "score": 7.1,
+      "summary": "Saviynt's AI-powered identity platform manages and governs human and non-human access to all of an organization's applications, data, and business processes. Customers trust Saviynt to safeguard their digital assets, drive operational efficiency,…"
+    },
+    {
+      "id": "Arbeitnow:remote-enterprise-account-executive-dach-427046",
+      "title": "Enterprise Account Executive - DACH",
+      "company": "Clickup",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/clickup/remote-enterprise-account-executive-dach-427046",
+      "date": "2026-12-20",
+      "source": "Arbeitnow",
+      "score": 6.8,
+      "summary": "At ClickUp, we're building the future of work: the first truly converged AI workspace unifying tasks, docs, chat, calendar, and enterprise search, all supercharged by context-driven AI. We are an AI-native company. Every team member is expected…"
+    },
     {
       "id": "Arbeitnow:director-business-development-genomics-united-states-or-the-european-union-234779",
       "title": "Director, Business Development (Genomics)",
