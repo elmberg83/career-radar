@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T16:23:17.348259+00:00",
+  "updated_at": "2026-12-22T21:45:59.747055+00:00",
   "jobs": [
     {
       "id": "Arbeitnow:remote-account-director-gsi-kyndryl-54826",
@@ -22,6 +22,28 @@
       "source": "Arbeitnow",
       "score": 7.1,
       "summary": "Sonatype is the company helping enterprises build with confidence in the AI era. Trusted by thousands of enterprises and millions of developers, Sonatype gives organizations the intelligence and automated governance to manage the open source,…"
+    },
+    {
+      "id": "Arbeitnow:remote-enterprise-account-executive-emea-450703",
+      "title": "Enterprise Account Executive (EMEA)",
+      "company": "Trulioo",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/trulioo/remote-enterprise-account-executive-emea-450703",
+      "date": "2026-12-22",
+      "source": "Arbeitnow",
+      "score": 6.0,
+      "summary": "Are you ready to embark on a career that truly affects people around the world? Trulioo invites you to be a catalyst for change in the dynamic realm of digital identity verification. As the global front-runner in our industry, we are redefining…"
+    },
+    {
+      "id": "Arbeitnow:account-manager-nurnberg-328061",
+      "title": "Account Manager",
+      "company": "Ria Money Transfer",
+      "location": "Nürnberg [Remote]",
+      "url": "https://www.arbeitnow.com/jobs/companies/ria-money-transfer/account-manager-nurnberg-328061",
+      "date": "2026-12-22",
+      "source": "Arbeitnow",
+      "score": 6.0,
+      "summary": "We open ways for a better everyday life. That’s the purpose that drives everything we do at Ria. For people around the world, sending money is about far more than a transaction. It’s about supporting family, creating opportunities, and helping…"
     },
     {
       "id": "Arbeitnow:remote-customer-success-manager-pcb-238513",
