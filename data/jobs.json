@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-22T21:45:59.747055+00:00",
+  "updated_at": "2026-12-23T01:53:38.763824+00:00",
   "jobs": [
+    {
+      "id": "Arbeitnow:remote-associate-director-customer-success-109196",
+      "title": "Associate Director, Customer Success",
+      "company": "Spring Health",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/spring-health/remote-associate-director-customer-success-109196",
+      "date": "2026-12-23",
+      "source": "Arbeitnow",
+      "score": 7.9,
+      "summary": "Our mission: eliminating every barrier to mental health. Spring Health is a global mental health company on a mission to eliminate every barrier to mental health. We're building a world where getting support is simple, personal, and built around…"
+    },
     {
       "id": "Arbeitnow:remote-account-director-gsi-kyndryl-54826",
       "title": "Account Director GSI, (Kyndryl)",
@@ -880,28 +891,6 @@
       "source": "Arbeitnow",
       "score": 6.0,
       "summary": "Enterprise Account Executive - UK (London) Location: UK (London Remote) Type: Full-time Reports to: Josh Kriss, COO The Role Geordie helps enterprises adopt AI agents safely and see what those agents are actually worth. We were founded in April…"
-    },
-    {
-      "id": "Arbeitnow:enterprise-account-executive-uk-london-293143",
-      "title": "Enterprise Account Executive - UK",
-      "company": "Ema",
-      "location": "United Kingdom (Remote)",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/ema/enterprise-account-executive-uk-london-293143",
-      "date": "2026-12-01",
-      "source": "Arbeitnow",
-      "score": 6.0,
-      "summary": "About Ema Ema builds AI Employees for HR, IT and Finance. Our AI Employees take on the busy work across the employee experience, from recruiting, onboarding and benefits to IT support, invoice processing and payroll, so people can spend their…"
-    },
-    {
-      "id": "Arbeitnow:remote-account-manager-field-sales-lower-midlands-london-uk-south-87928",
-      "title": "Account Manager, Field Sales - Lower Midlands/London/UK South",
-      "company": "Tonies",
-      "location": "UK - Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/tonies/remote-account-manager-field-sales-lower-midlands-london-uk-south-87928",
-      "date": "2026-12-01",
-      "source": "Arbeitnow",
-      "score": 6.0,
-      "summary": "tonies is the world’s leading interactive audio platform for children, with over 12 million Tonieboxes and 173 million Tonies sold globally. Our intuitive, screen-free system empowers children to learn and play independently in a safe and…"
     },
     {
       "id": "Greenhouse · Trustpilot:8272986",
