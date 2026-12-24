@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-24T09:41:24.388693+00:00",
+  "updated_at": "2026-12-24T16:56:57.325863+00:00",
   "jobs": [
+    {
+      "id": "Arbeitnow:enterprise-account-executive-london-471317",
+      "title": "Enterprise Account Executive (London)",
+      "company": "Replit",
+      "location": "Remote - United Kingdom",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/replit/enterprise-account-executive-london-471317",
+      "date": "2026-12-24",
+      "source": "Arbeitnow",
+      "score": 6.8,
+      "summary": "Replit is the agentic software creation platform that enables anyone to build applications using natural language. With millions of users worldwide, Replit is democratizing software development by removing traditional barriers to application…"
+    },
     {
       "id": "Arbeitnow:senior-customer-success-managerin-50-100-remote-freelance-zurich-220996",
       "title": "Senior Customer Success Manager*in (50-100%) Remote / Freelance",
