@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T21:44:36.097101+00:00",
+  "updated_at": "2026-12-28T01:51:31.444468+00:00",
   "jobs": [
     {
       "id": "Arbeitnow:enterprise-account-executive-berlin-192373",
@@ -11,6 +11,28 @@
       "source": "Arbeitnow",
       "score": 6.8,
       "summary": "Your mission Full-cycle Enterprise sales: Own prospecting, qualification, negotiations and closing. Sales motion: 6+ month cycles, €100K–€1M deal sizes. Account ownership: Manage 30–50 named enterprise accounts (large contractors, developers,…"
+    },
+    {
+      "id": "Arbeitnow:remote-enterprise-account-executive-ii-uae-185252",
+      "title": "Enterprise Account Executive II - UAE",
+      "company": "Camunda",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-enterprise-account-executive-ii-uae-185252",
+      "date": "2026-12-27",
+      "source": "Arbeitnow",
+      "score": 6.0,
+      "summary": "Camunda is the enterprise platform for agentic orchestration , enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end business processes. With built-in governance, auditability, and human oversight, Camunda…"
+    },
+    {
+      "id": "Arbeitnow:remote-enterprise-account-executive-iii-nordic-39180",
+      "title": "Enterprise Account Executive III - Nordic",
+      "company": "Camunda",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-enterprise-account-executive-iii-nordic-39180",
+      "date": "2026-12-27",
+      "source": "Arbeitnow",
+      "score": 6.0,
+      "summary": "Camunda is the enterprise platform for agentic orchestration , enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end business processes. With built-in governance, auditability, and human oversight, Camunda…"
     },
     {
       "id": "Arbeitnow:remote-sales-director-uk-london-468655",
@@ -748,50 +770,6 @@
       "source": "Arbeitnow",
       "score": 6.8,
       "summary": "Account Executive (m/f/x) (English Speaking) Location: EU (Remote) Comp: 120k EUR base Territories: UKI/Nordics Who You’ll Work For : At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a…"
-    },
-    {
-      "id": "Arbeitnow:remote-partnerships-manager-north-west-264685",
-      "title": "Partnerships Manager (North West)",
-      "company": "Allica Bank",
-      "location": "Remote, UK",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/allica-bank/remote-partnerships-manager-north-west-264685",
-      "date": "2026-12-06",
-      "source": "Arbeitnow",
-      "score": 7.9,
-      "summary": "About Allica Bank Allica is the UK’s fastest growing company - and the fastest-growing financial technology (Fintech) firm ever. Our purpose is to help established SMEs, one of the last major underserved opportunities in Fintech. Established SMEs…"
-    },
-    {
-      "id": "Arbeitnow:remote-regional-sales-director-france-328837",
-      "title": "Regional Sales Director - France",
-      "company": "gitlab",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.fr/jobs/companies/gitlab/remote-regional-sales-director-france-328837",
-      "date": "2026-12-06",
-      "source": "Arbeitnow",
-      "score": 7.5,
-      "summary": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate…"
-    },
-    {
-      "id": "Arbeitnow:customer-success-manager-public-sector-emea-french-speaking-55125",
-      "title": "Customer Success Manager, Public Sector EMEA (French Speaking)",
-      "company": "TRM Labs",
-      "location": "EMEA",
-      "url": "https://www.arbeitnow.com/jobs/companies/trm-labs/customer-success-manager-public-sector-emea-french-speaking-55125",
-      "date": "2026-12-06",
-      "source": "Arbeitnow",
-      "score": 7.1,
-      "summary": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct…"
-    },
-    {
-      "id": "Arbeitnow:customer-success-manager-public-sector-emea-72157",
-      "title": "Customer Success Manager, Public Sector (EMEA)",
-      "company": "TRM Labs",
-      "location": "EMEA",
-      "url": "https://www.arbeitnow.com/jobs/companies/trm-labs/customer-success-manager-public-sector-emea-72157",
-      "date": "2026-12-06",
-      "source": "Arbeitnow",
-      "score": 7.1,
-      "summary": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct…"
     },
     {
       "id": "Greenhouse · Trustpilot:8272986",
