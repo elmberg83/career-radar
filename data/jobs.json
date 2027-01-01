@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-31T19:18:16.288794+00:00",
+  "updated_at": "2027-01-01T01:03:34.464187+00:00",
   "jobs": [
+    {
+      "id": "Arbeitnow:remote-commercial-director-298007",
+      "title": "Commercial Director",
+      "company": "Bookboost",
+      "location": "the Netherlands Remote",
+      "url": "https://www.arbeitnow.nl/jobs/companies/bookboost/remote-commercial-director-298007",
+      "date": "2026-12-31",
+      "source": "Arbeitnow",
+      "score": 7.1,
+      "summary": "Your mission Join the Revolution in Hospitality Tech Bookboost is the Hospitality Experience Platform that empowers hotels to understand and engage their guests like never before. We unify guest data, automate personalised communication, and…"
+    },
     {
       "id": "Arbeitnow:remote-senior-partnerships-sales-manager-eastern-europe-154164",
       "title": "Senior Partnerships Sales Manager (Eastern Europe)",
@@ -22,6 +33,28 @@
       "source": "Arbeitnow",
       "score": 7.1,
       "summary": "About Zip Zip is the AI platform for enterprise procurement — built for humans and agents working together. By orchestrating procurement across teams, tools, and suppliers with the help of AI agents, companies can secure the resources they need…"
+    },
+    {
+      "id": "Arbeitnow:remote-senior-sales-manager-aussendienst-all-genders-79897",
+      "title": "(Senior) Sales Manager Außendienst (all genders)",
+      "company": "Inovisco",
+      "location": "Remote - Leipzig",
+      "url": "https://www.arbeitnow.com/jobs/companies/inovisco/remote-senior-sales-manager-aussendienst-all-genders-79897",
+      "date": "2026-12-31",
+      "source": "Arbeitnow",
+      "score": 6.0,
+      "summary": "We want you! Neue Standorte gewinnen. Partnerschaften aufbauen. Unser Netzwerk erweitern. Wir bei DIGOOH bringen digitale Außenwerbung direkt an den Point of Sale. Mit unseren digitalen Werbescreens schaffen wir moderne Werbemöglichkeiten im…"
+    },
+    {
+      "id": "Arbeitnow:remote-senior-sales-manager-aussendienst-all-genders-437008",
+      "title": "(Senior) Sales Manager Außendienst (all genders)",
+      "company": "Inovisco",
+      "location": "Remote - Nürnberg",
+      "url": "https://www.arbeitnow.com/jobs/companies/inovisco/remote-senior-sales-manager-aussendienst-all-genders-437008",
+      "date": "2026-12-31",
+      "source": "Arbeitnow",
+      "score": 6.0,
+      "summary": "We want you! Neue Standorte gewinnen. Partnerschaften aufbauen. Unser Netzwerk erweitern. Wir bei DIGOOH bringen digitale Außenwerbung direkt an den Point of Sale. Mit unseren digitalen Werbescreens schaffen wir moderne Werbemöglichkeiten im…"
     },
     {
       "id": "Arbeitnow:remote-key-account-manager-mid-market-18787",
@@ -660,83 +693,6 @@
       "source": "Arbeitnow",
       "score": 6.0,
       "summary": "Artemis is building the future of AI-driven cybersecurity, helping companies defend themselves in an era where AI is fighting AI on the cyber battlefield. Our platform brings a new approach to the $100B security operations market. It builds a…"
-    },
-    {
-      "id": "Arbeitnow:remote-director-of-strategic-accounts-emerging-enterprise-20500",
-      "title": "Director of Strategic Accounts - Emerging Enterprise",
-      "company": "tanium",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/tanium/remote-director-of-strategic-accounts-emerging-enterprise-20500",
-      "date": "2026-12-10",
-      "source": "Arbeitnow",
-      "score": 7.9,
-      "summary": "<p><strong><span class=\"TextRun SCXW18716329 BCX0\" lang=\"EN-US\" data-contrast=\"auto\"><span class=\"NormalTextRun SCXW18716329 BCX0\" data-ccp-parastyle=\"heading 1\">D</span><span class=\"NormalTextRun SCXW18716329 BCX0\" data-ccp-parastyle=\"heading…"
-    },
-    {
-      "id": "Arbeitnow:remote-senior-customer-success-manager-uk-270641",
-      "title": "Senior Customer Success Manager - UK",
-      "company": "Apollo Graphql",
-      "location": "United Kingdom (Remote)",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/apollo-graphql/remote-senior-customer-success-manager-uk-270641",
-      "date": "2026-12-10",
-      "source": "Arbeitnow",
-      "score": 7.9,
-      "summary": "About the role and team Apollo's Customer Success team drives adoption across our enterprise customers and helps them get the most out of GraphOS. In EMEA, those customers run GraphOS at scale, often across hundreds of services and dozens of…"
-    },
-    {
-      "id": "Arbeitnow:remote-team-lead-customer-success-southern-europe-336211",
-      "title": "Team Lead Customer Success - Southern Europe",
-      "company": "Constructor",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/constructor/remote-team-lead-customer-success-southern-europe-336211",
-      "date": "2026-12-10",
-      "source": "Arbeitnow",
-      "score": 7.9,
-      "summary": "About You You're a jack-of-all-trades with a passion for cool technology and interacting with people and making them happy. You're a self-starter who's good at triaging problems and working on the most important one. You've worked directly with…"
-    },
-    {
-      "id": "Arbeitnow:remote-senior-commercial-customer-success-manager-dutch-speaking-283046",
-      "title": "(Senior) Commercial Customer Success Manager (d/f/m) - Dutch Speaking",
-      "company": "Vivenu",
-      "location": "Hybrid/Remote Netherlands",
-      "url": "https://www.arbeitnow.nl/jobs/companies/vivenu/remote-senior-commercial-customer-success-manager-dutch-speaking-283046",
-      "date": "2026-12-10",
-      "source": "Arbeitnow",
-      "score": 7.1,
-      "summary": "Redefine the future of live entertainment tech Welcome to vivenu, the global leader in event ticketing tech and one of the world’s fastest-growing live entertainment tech firms. We are transforming event ticketing for global leaders like the…"
-    },
-    {
-      "id": "Arbeitnow:channel-account-manager-emea-london-92845",
-      "title": "Channel Account Manager, EMEA",
-      "company": "Netboxlabs",
-      "location": "UK, Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/netboxlabs/channel-account-manager-emea-london-92845",
-      "date": "2026-12-10",
-      "source": "Arbeitnow",
-      "score": 6.8,
-      "summary": "NetBox Labs is seeking a Channel Account Manager (CAM) to play a key role in the growth and expansion of our partner business. You will report to the VP of Partnerships. Your mandate is simple to state and demanding to execute: drive NetBox Labs…"
-    },
-    {
-      "id": "Arbeitnow:remote-enterprise-account-executive-uk-london-49552",
-      "title": "Enterprise Account Executive, UK",
-      "company": "Chaos",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/chaos/remote-enterprise-account-executive-uk-london-49552",
-      "date": "2026-12-10",
-      "source": "Arbeitnow",
-      "score": 6.0,
-      "summary": "**This position is based in the UK with remote working options. Applicants must hold a valid work/residence permit for the respective location.** Chaos is a leading global software company that provides world-class visualization and design…"
-    },
-    {
-      "id": "Arbeitnow:remote-enterprise-account-executive-iii-oil-and-gas-na-346018",
-      "title": "Enterprise Account Executive III - Oil and Gas - NA",
-      "company": "Camunda",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-enterprise-account-executive-iii-oil-and-gas-na-346018",
-      "date": "2026-12-10",
-      "source": "Arbeitnow",
-      "score": 6.0,
-      "summary": "Camunda is the enterprise platform for agentic orchestration , enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end business processes. With built-in governance, auditability, and human oversight, Camunda…"
     },
     {
       "id": "Greenhouse · Trustpilot:8272986",
